@@ -1,0 +1,2 @@
+# jeomechusite
+jeomechu yamujigehaedeuripnida
