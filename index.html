@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Take Eat · 오늘 뭐 먹지?</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <section id="home" aria-labelledby="home-title">
+      <header class="brand">Take Eat</header>
+      <h1 id="home-title" tabindex="-1">오늘 뭐 먹지?</h1>
+      <div id="filters" class="filter-panel"></div>
+      <div class="result" role="status" aria-atomic="true">
+        <span id="result-label">추천 메뉴</span>
+        <strong id="result">카테고리를 골라 추천받아 보세요.</strong>
+      </div>
+      <div class="actions">
+        <button id="recommend" class="primary" type="button">랜덤 메뉴 추천</button>
+        <button id="repeat" type="button">다시 추천받기</button>
+      </div>
+      <button id="manage" class="navigation" type="button">메뉴 관리로 이동 →</button>
+    </section>
+    <section id="management" aria-labelledby="management-title" hidden>
+      <h1 id="management-title" tabindex="-1">메뉴 관리</h1>
+      <form id="menu-form" class="entry-card">
+        <label for="name">음식 이름</label>
+        <input id="name" placeholder="예: 김치찌개" aria-describedby="name-error">
+        <p id="name-error" class="field-error" aria-live="polite"></p>
+        <div class="fields">
+          <label>조리 방식 <select id="method"></select></label>
+          <label>음식 문화권 <select id="cuisine"></select></label>
+        </div>
+        <button class="primary" type="submit">메뉴 추가</button>
+      </form>
+      <h2>등록된 음식 <span id="count"></span></h2>
+      <ul id="menu-list"></ul>
+      <button id="back" class="navigation" type="button">← 메인 화면으로 돌아가기</button>
+    </section>
+  </main>
+</body>
+</html>
